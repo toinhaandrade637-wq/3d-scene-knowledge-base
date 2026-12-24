@@ -1,0 +1,111 @@
+{
+  "renderer": "llvmpipe (LLVM 19.1.7, 256 bits)",
+  "version": "OpenGL ES 3.2 Mesa 25.0.7-2+deb13u1",
+  "resolution": [
+    1440,
+    960
+  ],
+  "fragment_sha256": "46e1497afa1d9f720bb41a44bf73dc8ce7e6672140530e544190110b380f6b8d",
+  "images": {
+    "base": {
+      "uniforms": {
+        "split": 1.0,
+        "yaw": 0.44,
+        "tilt": 0.26,
+        "power": 1.0,
+        "rough": 0.26,
+        "sun": -0.88,
+        "ao": 1.0,
+        "detail": 1.0,
+        "zoom": 1.0,
+        "mode": 0.0,
+        "fine": 1.0,
+        "edge": 1.0,
+        "reference": 0.0
+      },
+      "ppm_sha256": "4880bbf5f1beb6d52a0d817ceb637ef7574fc4c9d64066455dfab62686a01919"
+    },
+    "finish": {
+      "uniforms": {
+        "split": 0.0,
+        "yaw": 0.44,
+        "tilt": 0.26,
+        "power": 1.0,
+        "rough": 0.26,
+        "sun": -0.88,
+        "ao": 1.0,
+        "detail": 1.0,
+        "zoom": 1.0,
+        "mode": 0.0,
+        "fine": 1.0,
+        "edge": 1.0,
+        "reference": 0.0
+      },
+      "ppm_sha256": "f05423c46f9c0769bf723972c12e511992f51f9e112654e75c0023a8ecf1715b"
+    },
+    "satin": {
+      "uniforms": {
+        "split": 0.0,
+        "yaw": 0.44,
+        "tilt": 0.26,
+        "power": 1.0,
+        "rough": 0.62,
+        "sun": -0.88,
+        "ao": 1.0,
+        "detail": 1.0,
+        "zoom": 1.0,
+        "mode": 0.0,
+        "fine": 1.0,
+        "edge": 1.0,
+        "reference": 0.0
+      },
+      "ppm_sha256": "b2ee559660ffa4a1505835d5e892cef39ff7fe71a69c8762fd442789d9244e1d"
+    },
+    "contact-off": {
+      "uniforms": {
+        "split": 0.0,
+        "yaw": 0.44,
+        "tilt": 0.26,
+        "power": 1.0,
+        "rough": 0.26,
+        "sun": -0.88,
+        "ao": 0.0,
+        "detail": 1.0,
+        "zoom": 1.0,
+        "mode": 0.0,
+        "fine": 1.0,
+        "edge": 1.0,
+        "reference": 0.0
+      },
+      "ppm_sha256": "4ce09e9f08f55b2532992282cf45a5d99d908dceca04bbb3732ddc92bb727ada"
+    },
+    "close": {
+      "uniforms": {
+        "split": 0.0,
+        "yaw": -0.35,
+        "tilt": 0.13,
+        "power": 1.0,
+        "rough": 0.23,
+        "sun": -1.03,
+        "ao": 1.0,
+        "detail": 1.0,
+        "zoom": 1.63,
+        "mode": 0.0,
+        "fine": 1.0,
+        "edge": 1.0,
+        "reference": 0.0
+      },
+      "ppm_sha256": "909db42018ece2b8a78d963b15c025529adc071a571fd671fba0661f925f241e"
+    }
+  },
+  "comparisons": {
+    "satin": {
+      "different_channels": 0,
+      "total_channels": 4147200
+    },
+    "contact-off": {
+      "different_channels": 0,
+      "total_channels": 4147200
+    }
+  }
+}

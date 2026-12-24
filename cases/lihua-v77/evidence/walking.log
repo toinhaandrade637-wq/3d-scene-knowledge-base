@@ -1,0 +1,44 @@
+pass officePass
+pass officeReturn
+pass toDesk
+pass hubAcross
+pass hubToLab
+pass ringWalk
+pass meetingApproach
+pass meetingExhibit
+pass toRing 1F
+pass toRing 7F
+pass fromRing 1F
+pass fromRing 7F
+pass pod_threshold
+pass hall_arrive
+pass main_to_old_gallery
+pass stairsUp
+pass stairsDown
+pass forecourt
+pass J01
+pass J03
+pass upper_observation
+pass upper_gallery
+pass meeting_room_circulation
+pass trial_arrive
+pass gameEntry
+pass gameBack
+pass stationGame
+pass J02
+pass enterFarm
+pass leaveFarm
+pass seedToBed
+pass moonBlind
+pass checkWater
+pass checkRepair
+pass moonTest
+pass board from lobbyLift
+pass board from hub
+pass screen doors, bridge and free camera sweeps
+pass entry_to_bedside
+pass entry_to_kitchen
+pass entry_to_work_zone
+pass past
+pass school
+pass meeting

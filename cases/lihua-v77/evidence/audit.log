@@ -1,0 +1,20 @@
+early 79 checked, 0 flagged
+plant 75 checked, 0 flagged
+leak 74 checked, 0 flagged
+repair 73 checked, 0 flagged
+replant 73 checked, 0 flagged
+postopen 77 checked, 0 flagged
+harvest 81 checked, 0 flagged
+ep4_morning 23 checked, 0 flagged
+ep4_day 29 checked, 0 flagged
+ep4_night 25 checked, 0 flagged
+ep4_leak 29 checked, 0 flagged
+ep4_repair 29 checked, 0 flagged
+ep4_test 27 checked, 0 flagged
+home_entry 6 checked, 0 flagged
+home_desk 6 checked, 0 flagged
+home_bed 6 checked, 0 flagged
+home_layout 6 checked, 0 flagged
+childhood_home 0 checked, 0 flagged
+childhood_classroom 0 checked, 0 flagged
+109 routes 718 passed 0 flagged 222184 samples
