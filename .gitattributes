@@ -1,0 +1,3 @@
+* text=auto eol=lf
+archive/drive-2026-12-24/** -text
+*.webp binary

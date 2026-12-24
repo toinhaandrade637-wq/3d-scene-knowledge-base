@@ -1,0 +1,36 @@
+{
+  "captured": "2026-12-24",
+  "source": "三维场景与道具制作经验库 · 原始资料",
+  "files": [
+    {
+      "name": "更新记录.md",
+      "bytes": 1809,
+      "modified": "2026-12-24T04:59:19.938Z",
+      "sha256": "55d0d1cf09776591f7fb922e00ffddabdf19f09cbfe89fef3e288a5169bf80e5"
+    },
+    {
+      "name": "场景与道具制作_全流程经验手册.md",
+      "bytes": 121913,
+      "modified": "2026-12-24T04:59:11.611Z",
+      "sha256": "c33877f950472d929773d25e546ae71c35241462b0e310d8a1ac8196181335fd"
+    },
+    {
+      "name": "案例索引_169条.csv",
+      "bytes": 47963,
+      "modified": "2026-12-24T04:43:18.171Z",
+      "sha256": "a36b0e8213f7eca7ff83beeadc417dce1490db57f8b78c45e8604211e096c4eb"
+    },
+    {
+      "name": "00_阅读与维护指南.md",
+      "bytes": 1257,
+      "modified": "2026-12-24T04:43:16.624Z",
+      "sha256": "1fe4d082ece17b357e446ab93ce8f5b71225c9b6f3b8985e414e33d209ce6204"
+    },
+    {
+      "name": "源文件核验清单_280条.csv",
+      "bytes": 121643,
+      "modified": "2026-12-24T04:43:14.898Z",
+      "sha256": "f6f42d32dcccf8e38bddb6136c81e976bc9f75d5db485fc95b1ba7d62dd161f4"
+    }
+  ]
+}
