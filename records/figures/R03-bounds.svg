@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="600" viewBox="0 0 1120 600" role="img" aria-labelledby="title desc">
+  <title id="title">跨分区三角形的保守视锥检测</title>
+  <desc id="desc">三角重心落在网格单元内，但右侧顶点在相机视锥内。名义网格不与视锥相交，真实包围盒却与视锥相交，必须保留。</desc>
+  <defs><pattern id="grid" width="100" height="100" patternUnits="userSpaceOnUse"><path d="M100 0H0V100" fill="none" stroke="#456273" stroke-width="1.2"/></pattern></defs>
+  <rect width="1120" height="600" fill="#101d28"/>
+  <text x="54" y="52" fill="#f3f5f6" font-family="sans-serif" font-size="28" font-weight="bold">跨格三角形：不要用名义网格替代真实包围盒</text>
+  <text x="54" y="82" fill="#9bb1bf" font-family="sans-serif" font-size="15">顶视二维示意 · 真实场景应检测三维 AABB 和相机六个裁剪平面</text>
+  <rect x="50" y="109" width="680" height="366" rx="10" fill="#172e3b"/>
+  <rect x="70" y="130" width="640" height="326" fill="url(#grid)"/>
+  <path d="M652 310 L310 155 L310 445 Z" fill="#4baeb4" fill-opacity=".16" stroke="#61d1ce" stroke-width="3"/>
+  <text x="514" y="200" fill="#80d9d5" font-family="sans-serif" font-size="19">相机视锥</text>
+  <circle cx="652" cy="310" r="8" fill="#85d9d8"/>
+  <text x="625" y="338" fill="#d7eeef" font-family="sans-serif" font-size="15">相机</text>
+  <rect x="200" y="200" width="100" height="100" fill="#db9c45" fill-opacity=".2" stroke="#e6a64e" stroke-width="3" stroke-dasharray="8 6"/>
+  <rect x="216" y="212" width="156" height="69" fill="none" stroke="#a4e4a1" stroke-width="3"/>
+  <path d="M216 265 L237 281 L372 212 Z" fill="#f0d3a7" fill-opacity=".8" stroke="#f7e0bc" stroke-width="2"/>
+  <circle cx="275" cy="253" r="5" fill="#101d28" stroke="#fff" stroke-width="2"/>
+  <circle cx="372" cy="212" r="5" fill="#a4e4a1"/>
+  <text x="147" y="191" fill="#e6a64e" font-family="sans-serif" font-size="16">名义格</text>
+  <text x="182" y="327" fill="#a4e4a1" font-family="sans-serif" font-size="17">真实包围盒</text>
+  <path d="M270 315 L270 281" stroke="#a4e4a1" stroke-width="1.5"/>
+  <text x="228" y="242" fill="#fff" font-family="sans-serif" font-size="13">重心</text>
+  <path d="M377 212 L435 185" stroke="#a4e4a1" stroke-width="1.5"/>
+  <text x="441" y="184" fill="#a4e4a1" font-family="sans-serif" font-size="15">真实顶点进入视锥</text>
+  <rect x="748" y="109" width="322" height="366" rx="10" fill="#172a37"/>
+  <text x="773" y="153" font-family="sans-serif" font-size="19" fill="#e6a64e" font-weight="bold">错误：名义格裁剪</text>
+  <text x="773" y="185" font-family="sans-serif" font-size="16" fill="#cbd9e0">重心所属格未进入视锥，</text>
+  <text x="773" y="210" font-family="sans-serif" font-size="16" fill="#cbd9e0">误删整片跨格三角形。</text>
+  <path d="M773 238H1045" stroke="#455665"/>
+  <text x="773" y="273" font-family="sans-serif" font-size="19" fill="#a4e4a1" font-weight="bold">正确：真实包围盒裁剪</text>
+  <text x="773" y="305" font-family="sans-serif" font-size="16" fill="#cbd9e0">包围盒覆盖全部真实顶点。</text>
+  <text x="773" y="330" font-family="sans-serif" font-size="16" fill="#cbd9e0">即使重心在视锥外，也保留。</text>
+  <text x="773" y="382" font-family="sans-serif" font-size="15" fill="#9bb1bf">保守结果可能包含额外三角形；</text>
+  <text x="773" y="405" font-family="sans-serif" font-size="15" fill="#9bb1bf">不能因为漏面风险而强行减少。</text>
+  <rect x="50" y="497" width="1020" height="59" rx="6" fill="#203949"/>
+  <text x="70" y="532" font-family="sans-serif" font-size="18" fill="#e4edf0">验证标准：同一相机实际画面无漏面；原索引、碰撞、射线和阴影仍独立有效。</text>
+</svg>
