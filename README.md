@@ -20,7 +20,7 @@
 | 处理穿玻璃、门异常、梯顶差一级、路线断开 | [《李华》V77 图解与实测](cases/lihua-v77/README.md) | [复现工具和日志](cases/lihua-v77/evidence/README.md) |
 | 多人同步、重力切换、道具身份连续 | [EP02 山城水厂](cases/ep02.md) · [八面骰](cases/props.md) | [复测与缺陷单](templates/review.md) |
 | 决定新模型、引擎或分工值不值得换 | [新旧方案的取舍](docs/evolution.md) | [对照试验单](templates/experiment.md) |
-| 搜集新技术，防止沿用过时做法 | [方法台账](records/README.md) · [研究队列](records/backlog.md) | [新增经验模板](templates/lesson.md)与[更新记录](CHANGELOG.md) |
+| 搜集新技术，防止沿用过时做法 | [方法台账](records/README.md) · [研究队列](records/backlog.md) | [17项公开工具复核与三项试验](records/toolchain-review-20261228.md) · [新增经验模板](templates/lesson.md)与[更新记录](CHANGELOG.md) |
 
 ## 一个容易被静帧掩盖的问题
 

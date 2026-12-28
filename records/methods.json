@@ -309,5 +309,47 @@
     "review_on": "2027-01-21",
     "trigger": "取得实际设备读数、出现漏面或扩展至动态阴影、透明材质或多重渲染",
     "keywords": "Three.js 视锥 索引 地形 绘制调用 三角面 AABB 性能"
+  },
+  {
+    "id": "L03",
+    "topic": "材质",
+    "name": "以独立材质语义和导出回读测试跨引擎降级",
+    "status": "试验",
+    "evidence": "工程建议",
+    "scope": "影视资产向浏览器GLB导出和跨引擎材质交付",
+    "test": "冻结几何机位光线，对五类材质分别核对线性通道、UV、回读外观和丢失参数，测未经等价映射的失败及设备成本",
+    "source": "records/toolchain-review-20261228.md",
+    "reviewed": "2026-12-28",
+    "review_on": "2027-01-21",
+    "trigger": "材质规范、目标渲染器、导出器、颜色管理或贴图编码变化",
+    "keywords": "OpenPBR MaterialX glTF GLB PBR ORM Substance 法线 粗糙度 透射 IOR 透明 色彩空间"
+  },
+  {
+    "id": "S05",
+    "topic": "建筑",
+    "name": "参考重建先锁定离散结构再拟合连续参数",
+    "status": "试验",
+    "evidence": "工程建议",
+    "scope": "从少量参考图重建可编辑且可交互的真实尺度场景",
+    "test": "锁对象连接、开口及支撑，已知标尺校准连续参数，独立留出正反视角和实走检验，未见背面标未知",
+    "source": "records/toolchain-review-20261228.md",
+    "reviewed": "2026-12-28",
+    "review_on": "2027-01-24",
+    "trigger": "新增参考、标尺、权重授权或空间反例，或取得可运行重建工具",
+    "keywords": "Dr.Agent MoGe SAM3D Infinigen BlenderGIS OpenUSD 参考图 重建 几何先验 尺度 反证 碰撞"
+  },
+  {
+    "id": "C03",
+    "topic": "摄影",
+    "name": "相机基准轨迹与可关闭的微运动残差分离",
+    "status": "试验",
+    "evidence": "工程建议",
+    "scope": "手持、肩扛或随载具运动的影视摄影与已有物理空间",
+    "test": "固定相机路线和事件，唯一叠加合法微运动，对照遮挡、穿模、同刻矩阵、信息可读和盲审，关闭应还原基准镜头",
+    "source": "records/toolchain-review-20261228.md",
+    "reviewed": "2026-12-28",
+    "review_on": "2027-01-24",
+    "trigger": "相机曲线版本、许可、引擎或采样变化，出现晕动和越界反例",
+    "keywords": "Camera Shakify 相机 摄影 运镜 运动残差 局部轴 CC0 倒拖"
   }
 ]
