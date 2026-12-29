@@ -351,5 +351,47 @@
     "review_on": "2027-01-24",
     "trigger": "相机曲线版本、许可、引擎或采样变化，出现晕动和越界反例",
     "keywords": "Camera Shakify 相机 摄影 运镜 运动残差 局部轴 CC0 倒拖"
+  },
+  {
+    "id": "M05",
+    "topic": "技术选型",
+    "name": "按资产取得许可及实际发布目的地设可提取文件门禁",
+    "status": "试验",
+    "evidence": "公开线索",
+    "scope": "免费扫描资产、源数据、私有制作转公开WebGL或线性成片",
+    "test": "对下载原件和全部派生文件逐一核对获取条款、许可文本、URL及SHA，扫描最终包和运行时资产，分别以未核实、可再分发、只允许项目集成为反例",
+    "source": "records/megascans-open-web-and-puzzle-level-20261229.md",
+    "reviewed": "2026-12-29",
+    "review_on": "2027-01-07",
+    "trigger": "资产许可、获取条款、公开目的地或派生方式变化",
+    "keywords": "Megascans Quixel Fab CC0 EULA Poly Haven GLB 许可 资产清单"
+  },
+  {
+    "id": "P05",
+    "topic": "交互",
+    "name": "物证、身份推断和真实道具交接共用一份实体账本",
+    "status": "试验",
+    "evidence": "工程建议",
+    "scope": "多身份、多地点、计时失败与真实物品交接的解谜关卡",
+    "test": "证据从真实眼耳和实物触发，校验持有者与唯一UUID和实际双方接触，故障退回同一物品，倒拖、离场同刻及缺人均不误判",
+    "source": "records/megascans-open-web-and-puzzle-level-20261229.md",
+    "reviewed": "2026-12-29",
+    "review_on": "2027-01-21",
+    "trigger": "剧情规则、光路、人物布局、道具、终局计时或新增交互",
+    "keywords": "实体账本 身份 物证 接触 解谜 时间窗 退件 双方 终局"
+  },
+  {
+    "id": "R04",
+    "topic": "性能",
+    "name": "异步纹理按固定GPU存储尺寸更新像素并做延迟回归",
+    "status": "采用",
+    "evidence": "项目实测",
+    "scope": "异步照片纹理的占位、上传及Canvas更新存储尺寸需固定的网页",
+    "test": "占位固定实际尺寸，记录同一Canvas；人为延迟真实四张图片，重复切换场景、暂停、截图，核对GL/JS为零并确认真实纹理ready",
+    "source": "records/megascans-open-web-and-puzzle-level-20261229.md",
+    "reviewed": "2026-12-29",
+    "review_on": "2027-01-21",
+    "trigger": "纹理尺寸、图像编码、上传路径、mip、场景懒加载或目标GPU变化",
+    "keywords": "WebGL GPU texture immutable TexStorage Canvas 纹理 异步 GL_INVALID_VALUE 延迟"
   }
 ]
