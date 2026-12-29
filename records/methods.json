@@ -393,5 +393,33 @@
     "review_on": "2027-01-21",
     "trigger": "纹理尺寸、图像编码、上传路径、mip、场景懒加载或目标GPU变化",
     "keywords": "WebGL GPU texture immutable TexStorage Canvas 纹理 异步 GL_INVALID_VALUE 延迟"
+  },
+  {
+    "status": "试验",
+    "evidence": "公开线索",
+    "source": "records/cinematic-city-procedural-offline-20261229.md",
+    "reviewed": "2026-12-29",
+    "review_on": "2027-01-29",
+    "id": "M06",
+    "topic": "材质",
+    "name": "程序材质按真实米制部件与稳定构件ID分层",
+    "scope": "影视离线和网页共享布局、局部材料复用",
+    "test": "同机位近中远实拍对照原材质、检查固有色/粗糙度/法线、相邻帧随机值固定，实际资源及帧耗同时记录",
+    "trigger": "材质模型、实例ID、场景尺度与目标镜头变化",
+    "keywords": "程序材质 稳定随机 米制 UV PBR 构件"
+  },
+  {
+    "status": "试验",
+    "evidence": "公开线索",
+    "source": "records/cinematic-city-procedural-offline-20261229.md",
+    "reviewed": "2026-12-29",
+    "review_on": "2027-01-29",
+    "id": "R05",
+    "topic": "性能",
+    "name": "离线体积光独立深度通道，不照搬至实时页面",
+    "scope": "静态环境照明后期与实时网页不同预算",
+    "test": "同一scene输出beauty/depth/太阳深度，比较图像和耗时；网页简化版本测FFR/输入响应/邻帧，检验遮挡不被伪造",
+    "trigger": "太阳、动态遮挡、实时目标GPU或输出分辨率变化",
+    "keywords": "体积雾 froxel shadow map 深度 后期 流畅实时"
   }
 ]
