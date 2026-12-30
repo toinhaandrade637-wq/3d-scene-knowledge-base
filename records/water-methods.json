@@ -1,0 +1,30 @@
+[
+  {
+    "id": "W01",
+    "topic": "水体",
+    "name": "先稳住整段水位，再对涉水动作局部细化",
+    "status": "试验",
+    "evidence": "公开线索",
+    "scope": "离线浅河、可用高度场表示的河床和单个移动物体",
+    "test": "粗格检查水量趋势，细盒包住全程动作，拼接处核对水位、速度与泡沫密度，另测显存和缓存",
+    "source": "records/film-river-water-20261230.md",
+    "reviewed": "2026-12-30",
+    "review_on": "2027-01-30",
+    "trigger": "更换求解器、显卡、格宽、镜头或碰撞体",
+    "keywords": "Film River FLIP NVIDIA Warp Blender 河流 泡沫 粒子 显存 水位"
+  },
+  {
+    "id": "W02",
+    "topic": "水体",
+    "name": "按碰撞后的湿区步距触发波纹，用静止和跳转作反例",
+    "status": "采用",
+    "evidence": "项目实测",
+    "scope": "实时浅水步行、静态饮水点与水帘接触线，限表面视觉反馈",
+    "test": "固定视角比较静止与步行，改变帧间隔核对落点与时间，检查离水、切镜、拖进度和低画质回退",
+    "source": "records/film-river-water-20261230.md",
+    "reviewed": "2026-12-30",
+    "review_on": "2027-01-30",
+    "trigger": "改变地面、水位、父级变换、角色步态或反射设置",
+    "keywords": "WebGL 交互 涉水 水波 水纹 反射 波纹 白鹿 瀑布 万界"
+  }
+]

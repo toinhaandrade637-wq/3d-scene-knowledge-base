@@ -14,6 +14,11 @@ ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = ROOT / "archive/drive-2026-12-24"
 METHODS = ROOT / "records/methods.json"
 INDEX = ROOT / "records/README.md"
+# Each collection owns its index. Search, review and ID validation span collections.
+COLLECTIONS = (
+    (METHODS, INDEX, "方法台账"),
+    (ROOT / "records/water-methods.json", ROOT / "records/water-index.md", "水体方法台账"),
+)
 EVIDENCE = ROOT / "cases/lihua-v77/evidence"
 STATES = ("采用", "试验", "待复核", "已替换")
 LEVELS = {"项目实测", "复盘", "工程建议", "公开线索"}
@@ -77,15 +82,17 @@ def status(m, day):
     return "到期待查" if date.fromisoformat(m["review_on"]) <= day else m["status"]
 
 
-def render(items):
+def render(items, source=METHODS, title="方法台账"):
     lines = [
-        "# 方法台账", "",
-        "[首页](../README.md) · [研究队列](backlog.md) · [取舍原则](../docs/evolution.md) · [编辑源](methods.json)", "",
+        f"# {title}", "",
+        f"[首页](../README.md) · [研究队列](backlog.md) · [取舍原则](../docs/evolution.md) · [编辑源]({source.name})", "",
         "表内状态为最近一次评审结论。日期和触发条件取较早者。查今天仍在适用期的建议可用 `python3 tools/kb.py find --current`，复核清单用 `python3 tools/kb.py review`。", "",
         "采用表示在相应条件下优先尝试。证据类型另列，工程建议仍需在本项目验证。过期、待复核或已替换的方法不会进入命令行当前推荐。", ""
     ]
     for state in STATES:
         group = [m for m in items if m["status"] == state]
+        if not group and source != METHODS:
+            continue
         lines += [f"## {state} · {len(group)}", "",
                   "| 编号与依据 | 方法与适用范围 | 怎么检验 | 上次评审 → 复核或替代 |",
                   "|---|---|---|---|"]
@@ -178,9 +185,13 @@ def main():
     for parser in (find, review):
         parser.add_argument("--on", type=date.fromisoformat, default=TODAY, metavar="YYYY-MM-DD")
     args = cli.parse_args()
-    items = validate(read_json(METHODS))
+    collections = [(src, index, title, read_json(src)) for src, index, title in COLLECTIONS]
+    for src, _, _, entries in collections:
+        require(isinstance(entries, list) and entries, "缺少方法 " + src.name)
+    items = validate([entry for _, _, _, entries in collections for entry in entries])
     if args.action == "build":
-        INDEX.write_text(render(items), encoding="utf-8", newline="\n")
+        for src, index, title, entries in collections:
+            index.write_text(render(entries, src, title), encoding="utf-8", newline="\n")
     elif args.action == "find":
         search(items, args)
     elif args.action == "review":
@@ -191,7 +202,9 @@ def main():
     else:
         check_archive()
         check_logs()
-        require(INDEX.read_text(encoding="utf-8") == render(items), "请先运行 build 重建索引")
+        for src, index, title, entries in collections:
+            require(index.read_text(encoding="utf-8") == render(entries, src, title),
+                    "请先运行 build 重建索引 " + index.name)
         print("方法", len(items), dict(Counter(m["status"] for m in items)))
         print("本地文档链接", check_links(), "处路径存在。未联网验证外部链接。")
 

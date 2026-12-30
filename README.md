@@ -2,7 +2,7 @@
 
 从一场戏里找出最容易搭错的动作，用可运行的例子和对照画面检查它。这里汇集场景建模、道具、材质、光线、摄影、浏览器交互与性能的制作经验。
 
-**[下载单文件 HTML 实验](https://github.com/toinhaandrade637-wq/3d-scene-knowledge-base/raw/refs/heads/main/lab/render-lab.html)**　·　[看图和代码](lab/README.md)　·　[制作标准](docs/html-master.md)　·　[当前方法](records/README.md)　·　[完整资料](archive/README.md)
+**[下载单文件 HTML 实验](https://github.com/toinhaandrade637-wq/3d-scene-knowledge-base/raw/refs/heads/main/lab/render-lab.html)**　·　[看图和代码](lab/README.md)　·　[制作标准](docs/html-master.md)　·　[通用方法](records/README.md)　·　[水体方法](records/water-index.md)　·　[完整资料](archive/README.md)
 
 | 基础着色 | 材质与光线 |
 |---|---|
@@ -15,6 +15,7 @@
 | 现在要做什么 | 从哪里开始 | 可以直接拿走什么 |
 |---|---|---|
 | 剧本变成空间，确定距离、尺度、先后和朝向 | [从一场戏搭出能用的空间](docs/production.md) | [开工单](templates/scene.md) |
+| 人物踏进浅水，白鹿低头饮水，水面怎样响应 | [局部水纹、落水点和离线河流](records/film-river-water-20261230.md) | [涉水动图](records/figures/wading-loop.webp) · [粒子量级试算](tools/river_budget.py) |
 | 确认“塑料感”来自结构、反射还是照明 | [建模与材质](docs/lookdev.md) | [单变量渲染对照](lab/README.md) |
 | 做出可直接操作的 HTML 场景 | [HTML 和渲染要求](docs/html-master.md) | [完整源码](lab/render-lab.html)与[控制器自检](tools/test_lab.cjs) |
 | 处理穿玻璃、门异常、梯顶差一级、路线断开 | [《李华》V77 图解与实测](cases/lihua-v77/README.md) | [复现工具和日志](cases/lihua-v77/evidence/README.md) |
