@@ -62,6 +62,8 @@
 | [材质通道](evidence/lighting.log) | 纹理通道、局部遮挡和活动部件排除规则 |
 | [计算对照](evidence/perf.log) | 每轮 360 次自由机位扫掠，预热后 5 轮耗时中位数从 5,631.25 毫秒到 156.56 毫秒，终点最大偏差 0 米。首轮约 36 倍，[同日复测](evidence/perf-repeat.log)约 23 倍。仅限这项计算 |
 
+**2026-12-31 补测。** 上述 360 次计算对照保留了物件筛选。在[独立斜面样例](../../records/R02-camera-batches.md)中，两组能同时跳过一个影响停点的面。迁移前再加一组完全逐面参照。原场景是否触发该条件未测。
+
 **LH-07 · V77 预览异常，后续版本待核。** 共查 90 张基础图、17 张门态图和 5 张到达图。[七层默认图](https://raw.githubusercontent.com/toinhaandrade637-wq/lihua-world/81b635c2a1e6f6b398862297dde51706c0be328f/stills/hub.webp)与[七层开门图](https://raw.githubusercontent.com/toinhaandrade637-wq/lihua-world/81b635c2a1e6f6b398862297dde51706c0be328f/stills/hub-open.webp)完全相同，画面闭门。选图键能正确切换，仍可能让兼容模式显示错误。此项与真实电梯能否乘坐分别记录。
 
 复测时固定 `#hub`，核对按钮和轿厢，完成“关 → 开 → 关”，进出电梯，换楼层再返回。文件字节不同只能排除完全重复，仍需对比门洞和实机画面。检查脚本会把这组已知异常明确列出。

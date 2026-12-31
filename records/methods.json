@@ -175,26 +175,27 @@
     "status": "采用",
     "evidence": "项目实测",
     "scope": "自由相机碰撞查询已被测为瓶颈",
-    "test": "记录冷热状态、版本与最大终点偏差，再比较耗时中位数",
+    "test": "固定版本，用完全逐面、只筛物件和分块三组核对双向停点最大偏差，再按面序和路线比较建表、峰值内存与冷热耗时中位数",
     "source": "cases/lihua-v77/README.md",
-    "reviewed": "2026-12-24",
+    "reviewed": "2026-12-31",
     "review_on": "2027-01-21",
-    "trigger": "模型规模、设备、查询分布或引擎改变",
+    "trigger": "模型规模、面序、设备、查询分布或引擎改变",
     "keywords": "相机 摄影机 渲染速度 成本 扫掠"
   },
   {
     "id": "R02",
     "topic": "性能",
     "name": "24 个三角面作为所有设备的固定分块",
-    "status": "待复核",
+    "status": "已替换",
     "evidence": "工程建议",
     "scope": "更换引擎或几何密度后",
-    "test": "按查询分布测试多种分块大小和其他索引方案，计入建表与峰值内存",
-    "source": "docs/evolution.md",
-    "reviewed": "2026-12-24",
-    "review_on": "2026-12-31",
-    "trigger": "拿到新的目标设备、模型或数据分布",
-    "keywords": "包围盒 AABB 计算性能"
+    "test": "相同斜面调换辅助面顺序后停点相差约 21 厘米，规则墙打乱面序后筛选成本也改变。按 R01 实测选型",
+    "source": "records/R02-camera-batches.md",
+    "reviewed": "2026-12-31",
+    "review_on": null,
+    "trigger": "固定面数不能保证结果一致或成本稳定",
+    "keywords": "相机 碰撞 面序 包围盒 AABB 计算性能",
+    "replacement": "R01"
   },
   {
     "id": "Q01",
@@ -421,5 +422,19 @@
     "test": "同一scene输出beauty/depth/太阳深度，比较图像和耗时；网页简化版本测FFR/输入响应/邻帧，检验遮挡不被伪造",
     "trigger": "太阳、动态遮挡、实时目标GPU或输出分辨率变化",
     "keywords": "体积雾 froxel shadow map 深度 后期 流畅实时"
+  },
+  {
+    "id": "R06",
+    "topic": "性能",
+    "name": "让物件和分块筛选覆盖能影响停点的最远交点",
+    "status": "试验",
+    "evidence": "工程建议",
+    "scope": "按入射角回退且允许检测请求终点外斜面的相机求交",
+    "test": "按本版回退上限只延长筛选线段，用单斜面、跨块换序和反向输入对照完全逐面，再复测动态姿态和代价",
+    "source": "records/R02-camera-batches.md",
+    "reviewed": "2026-12-31",
+    "review_on": "2027-01-21",
+    "trigger": "求交上限、姿态、缓存或精度变化，取得动态实景输入",
+    "keywords": "相机 玻璃 斜面 碰撞 AABB 扫掠 面序 终点 分块"
   }
 ]
