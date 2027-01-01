@@ -9,3 +9,8 @@
 | [awesome-ai-art](https://github.com/s045pd/awesome-ai-art/blob/main/README.md) · README blob 64c2ba8273073f8bbfa978cd6b511e00dac0489e | README 索引风格拆解与现场 shader 展示；代码标示 MIT | 固定同一几何/摄像机，单独替换材质、色域映射、笔触或着色机制，再检查近景、横移、反打。关联 L01/Q01 | 参考作品、图片、模型、纹理各自核对权利；不因代码许可证推断全部艺术作品可转载，不搬运图库或第三方图像 |
 
 优先把源项目版本、许可、复现状态录入队列；暂无项目实测结论，勿仅因发布日期更新而刷新旧方法的复核日期。
+
+### 2027-01-01 复查
+
+- Flowith README blob 775b1d20aee6e754c2c6f976272dc74581367e51：汇总已变更，但案例数量和互动数不作质量指标；无新增直接采用项。
+- Backyard POV README blob 仍为 c52621656c94631b1508939f3a875cec17cb0f99；另读其 SOUND brief，门角、头朝向与事件输入已纳入 [A01 独立试验](portal-acoustics-and-light-20270101.md)。

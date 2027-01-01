@@ -15,6 +15,7 @@
 | 现在要做什么 | 从哪里开始 | 可以直接拿走什么 |
 |---|---|---|
 | 剧本变成空间，确定距离、尺度、先后和朝向 | [从一场戏搭出能用的空间](docs/production.md) | [开工单](templates/scene.md) |
+| 从室外走入舱内时声音如何跟门态与位置变化 | [门洞声学与间接光复核](records/portal-acoustics-and-light-20270101.md) | [HTML 交互试验](lab/acoustic-portal.html) · [开关门对照图](records/figures/acoustic-portal.svg) |
 | 人物踏进浅水，白鹿低头饮水，水面怎样响应 | [局部水纹、落水点和离线河流](records/film-river-water-20261230.md) | [涉水动图](records/figures/wading-loop.webp) · [粒子量级试算](tools/river_budget.py) |
 | 确认“塑料感”来自结构、反射还是照明 | [建模与材质](docs/lookdev.md) | [单变量渲染对照](lab/README.md) |
 | 做出可直接操作的 HTML 场景 | [HTML 和渲染要求](docs/html-master.md) | [完整源码](lab/render-lab.html)与[控制器自检](tools/test_lab.cjs) |

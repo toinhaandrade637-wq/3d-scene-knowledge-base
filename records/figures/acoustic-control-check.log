@@ -1,0 +1,12 @@
+PASS same-side unaffected by door
+PASS open doorway permits straight path
+PASS closed door attenuates external source
+PASS wall beside open door remains occluded
+PASS interior source on same side stays audible
+PASS reciprocal direct path
+PASS door edge and just outside
+PASS rigid transform leaves acoustic result invariant
+PASS smooth parameter response independent of 30/60 fps subdivision
+PASS sweep open/closed over 201 points; finite bounded result
+PASS negative time fails
+11 tests passed. Control math only; no browser audio or real room measured.
